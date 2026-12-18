@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">AFree Auto Like Lite</string>
+    <string name="app_tagline">User-confirmed assistant &amp; floating panel for AFree</string>
+
+    <string name="accessibility_service_label">AFree Auto Like Lite Assistant</string>
+    <string name="accessibility_service_description">Detects when AFree is in the foreground, finds visible Like buttons for your explicit confirmation, prevents duplicate likes on the same video, and offers a manual scroll helper. Does not read passwords, personal data, or bypass CAPTCHAs.</string>
+
+    <string name="overlay_notification_channel_id">afree_overlay_channel</string>
+    <string name="overlay_notification_channel_name">AFree Floating Panel</string>
+    <string name="overlay_notification_title">AFree Auto Like Lite Active</string>
+    <string name="overlay_notification_text">Floating controls active while AFree is open.</string>
+
+    <string name="panel_title">AFREE AUTO LIKE LITE</string>
+    <string name="panel_start">START</string>
+    <string name="panel_stop">STOP</string>
+    <string name="panel_confirm_like">CONFIRM LIKE</string>
+    <string name="panel_scroll_next">SCROLL NEXT</string>
+    <string name="panel_completed_likes_fmt">COMPLETED LIKES: %1$d</string>
+    <string name="panel_status_fmt">STATUS: %1$s</string>
+
+    <string name="status_ready">READY</string>
+    <string name="status_waiting_afree">WAITING FOR AFREE</string>
+    <string name="status_scanning">SCANNING</string>
+    <string name="status_confirm_like">CONFIRM LIKE?</string>
+    <string name="status_already_liked">ALREADY LIKED</string>
+    <string name="status_paused_guard">PAUSED (SECURITY CHECK)</string>
+    <string name="status_stopped">STOPPED</string>
+
+    <string name="btn_grant_overlay">Grant Overlay</string>
+    <string name="btn_open_accessibility">Open Accessibility</string>
+    <string name="btn_allow_notifications">Allow Alerts</string>
+    <string name="btn_reset_counter">Reset Counter</string>
+    <string name="btn_edit_package">Edit Filter</string>
+    <string name="btn_clear_log">Clear</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "AFree Auto Like Lite",
+  "description": "Lightweight orange and black floating control panel and user-confirmed Accessibility helper for AFree.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
